@@ -70,7 +70,7 @@ Notipy 사용 중 자주 받는 질문과 그에 대한 답변을 정리한 페�
 
 **A.**
 네. Notipy는 오픈소스로 개발되고 있으며, 모든 소스는 아래 GitHub 저장소에서 공개되어 있습니다:
-🔗 [https://github.com/macqueen0987/notipy](https://github.com/macqueen0987/notipy)
+🔗 [https://github.com/macqueen0987/notipy](https://github.com/Notipy-DiscordBot/Notipy)
 
 ---
 
